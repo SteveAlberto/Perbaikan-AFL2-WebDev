@@ -3,10 +3,14 @@
 @section('content')
 <div class='cards'>
 
+
+
 <section aria-labelledby="cards-docs-title" class="mt-6 px-4 md:px-8">
     <div class="mx-auto max-w-7xl">
         <h2 id="cards-docs-title" class="sr-only">Lumora API documentation</h2>
-        <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <p class="font-mono text-xs text-center tracking-widest text-neutral-600 uppercase dark:text-neutral-400">Isi Blog Ini</p>
+        <p class="font-semibold mt-4 mx-auto max-w-3xl text-center text-4xl text-pretty text-neutral-600 dark:text-neutral-800">Perjalanan Jerome Polin</p>
+        <ul class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             <li class="@container">
                 <article
                     class="group relative flex h-full flex-col rounded-xl bg-white p-5 shadow-xs ring-1 ring-neutral-950/10 transition duration-200 ease-out hover:shadow-md hover:ring-neutral-950/20 has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-zinc-950 motion-safe:hover:-translate-y-0.5 motion-reduce:transition-none @sm:p-6 @md:flex-row @md:gap-4 dark:bg-neutral-900 dark:ring-neutral-800 dark:hover:ring-neutral-700 dark:has-[a:focus-visible]:outline-zinc-50">
