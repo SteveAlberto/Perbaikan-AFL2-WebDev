@@ -2,14 +2,14 @@
 @section('title', 'Home Jerome Polin')
 @section('content')
 <section aria-labelledby="hero-split-title"
-    class="relative isolate overflow-hidden bg-white px-4 py-16 md:px-8 md:py-24 dark:bg-neutral-950">
+    class="relative isolate overflow-hidden bg-white px-4 py-16 md:px-8 md:py-24 dark:bg-white">
     <div class="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2 lg:gap-16">
         <div class="max-w-2xl">
-            <p class="font-mono text-xs tracking-widest text-neutral-600 uppercase dark:text-neutral-400">YouTuber, penulis, dan pengusaha asal Indonesia</p>
+            <p class="font-mono text-xs tracking-widest text-neutral-950 uppercase dark:text-neutral-400">YouTuber, penulis, dan pengusaha asal Indonesia</p>
             <h1 id="hero-split-title"
-                class="mt-4 text-4xl leading-[1.05] font-semibold tracking-tighter text-balance text-neutral-950 sm:text-5xl xl:text-6xl dark:text-neutral-50">
+                class="mt-4 text-4xl leading-[1.05] font-semibold tracking-tighter text-balance text-neutral-950 sm:text-5xl xl:text-6xl dark:text-grey-800">
                 Jerome Polin Sijabat</h1>
-            <p class="mt-6 text-lg/7 text-pretty text-neutral-600 dark:text-neutral-400">Lulusan Matematika Terapan Waseda University, Jepang (2022) yang dikenal luas lewat kanal YouTube Nihongo Mantappu
+            <p class="mt-6 text-lg/7 text-pretty text-neutral-600 dark:text-neutral-800">Lulusan Matematika Terapan Waseda University, Jepang (2022) yang dikenal luas lewat kanal YouTube Nihongo Mantappu
     sejak Desember 2017 dengan sekitar 10 juta subscriber dan salam khas "Mantappu Jiwa!". Selain aktif sebagai kreator
     konten, ia juga merupakan penulis buku Mantappu Jiwa serta masuk daftar Forbes 30 Under 30 Asia 2021.</p>
             <div class="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">

@@ -2,22 +2,22 @@
 @section('title', 'About Jerome Polin')
 @section('content')
 
-    <div id="bn-news" class="flex min-h-screen flex-col bg-white dark:bg-neutral-950">
+    <div id="bn-news" class="flex min-h-screen flex-col bg-white dark:bg-white-950">
         <main class="mx-auto w-full max-w-7xl px-4 py-16 md:px-8 md:py-24">
             <div class="mx-auto max-w-3xl text-center">
                 <p class="font-mono text-xs tracking-widest text-neutral-600 uppercase dark:text-neutral-400">Tentang Website Ini</p>
                 <h1
-                    class="mt-3 text-4xl leading-[1.05] font-semibold tracking-tighter text-balance text-neutral-950 focus:outline-hidden sm:text-5xl dark:text-neutral-50">
+                    class="mt-3 text-4xl leading-[1.05] font-semibold tracking-tighter text-balance text-neutral-950 focus:outline-hidden sm:text-5xl dark:text-neutral-950">
                     Website ini memperkenalkan Jerome Polin sebagai tokoh inspiratif.</h1>
-                <p class="mx-auto mt-6 max-w-2xl text-lg/7 text-pretty text-neutral-600 dark:text-neutral-400">
+                <p class="mx-auto mt-6 max-w-2xl text-lg/7 text-pretty text-neutral-600 dark:text-neutral-800">
                     Halaman Home berisi pengenalan singkat tokoh. Halaman Blog berisi tiga tulisan mengenai pendidikan,
     konten, serta karya dan usaha Jerome Polin. Data dirangkum dari Waseda Weekly, The Jakarta Post, Jawa Pos,
     KapanLagi, dan Beritajatim.</p>
-                <p class="mx-auto mt-6 max-w-2xl text-lg/7 text-pretty text-neutral-600 dark:text-neutral-400">
+                <p class="font-mono mt-6 text-xs tracking-widest text-neutral-600 uppercase dark:text-neutral-400">
                     Profil Pembuat</p>
             </div>
 
-            <div class="mx-auto max-w-7xl">
+            <div class="mx-auto max-w-7xl mt-6">
             <h2 id="cards-docs-title" class="sr-only">Lumora API documentation</h2>
             <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-2">
                     <li class="@container">
